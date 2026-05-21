@@ -2,9 +2,8 @@ package com.lsbs.model;
 
 import java.io.Serializable;
 
-/**
- * Category Entity for grouping services.
- */
+///Category Entity for grouping services.
+
 public class Category implements Serializable {
     private int id;
     private String name;

@@ -3,9 +3,8 @@ package com.lsbs.model;
 import java.io.Serializable;
 import java.sql.Timestamp;
 
-/**
- * Wishlist Entity for tracking user favorites.
- */
+/// Wishlist Entity for tracking user favorites.
+
 public class Wishlist implements Serializable {
     private int id;
     private int userId;

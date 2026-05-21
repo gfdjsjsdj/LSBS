@@ -8,12 +8,12 @@
     <c:if test="${not empty param.msg && param.msg == 'logged_out'}">
         <div class="alert alert-success">You have been logged out successfully.</div>
     </c:if>
-    <c:if test="${not empty successMsg}">
-        <div class="alert alert-success">${successMsg}</div>
+    <c:if test="${not empty SuccessMsg}">
+        <div class="alert alert-success">${SuccessMsg}</div>
         <% session.removeAttribute("successMsg"); %>
-    </c:if>
-    <c:if test="${not empty errorMsg}">
-        <div class="alert alert-error">${errorMsg}</div>
+    </c:if> ///
+    <c:if test="${not empty ErrorMsg}">
+        <div class="alert alert-error">${ErrorMsg}</div>
     </c:if>
     <c:if test="${not empty param.error && param.error == 'unauthorized'}">
         <div class="alert alert-error">You don't have permission to access that page.</div>
@@ -40,9 +40,9 @@
         <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.8rem;">Login</button>
     </form>
 
-    <p style="margin-top: 1.5rem; text-align: center; font-size: 0.9rem;">
-        Don't have an account? <a href="${pageContext.request.contextPath}/register" style="color: var(--primary); font-weight: 600; text-decoration: none;">Register for free</a>
-    </p>
+    <a href="${pageContext.request.contextPath}/register">
+        Register for free
+    </a>
 </div>
 
 <jsp:include page="../common/footer.jsp" />

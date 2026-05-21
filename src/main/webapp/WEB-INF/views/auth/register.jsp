@@ -22,9 +22,11 @@
             <small style="color: var(--secondary); font-size: 0.75rem;">Valid email format required</small>
         </div>
 
-        <div class="form-group">
-            <label for="phone">Phone Number *</label>
-            <input type="tel" id="phone" name="phone" class="form-control" placeholder="e.g. 98XXXXXXXX" required pattern="[0-9]{10,15}">
+        <div       type="tel"
+                    id="phone"
+                    name="phone"
+                    required
+                    pattern="[0-9]{10,15}" placeholder="e.g. 98XXXXXXXX" required pattern="[0-9]{10,15}">
             <small style="color: var(--secondary); font-size: 0.75rem;">10-15 digits only</small>
         </div>
 

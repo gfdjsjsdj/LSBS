@@ -4,7 +4,7 @@
 
 <div style="background: var(--primary); padding: 4rem 5%; color: var(--white); text-align: center;">
     <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Professional Local Services</h1>
-    <p style="font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto;">Book trusted professionals for your home and office needs in just a few clicks.</p>
+    <p style="font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto;">Book trusted professionals for your Office and home needs in just a few clicks.</p>
     
     <div style="margin-top: 2.5rem; max-width: 700px; margin-left: auto; margin-right: auto;">
         <form action="${pageContext.request.contextPath}/services" method="GET" style="display: flex; gap: 0.5rem; background: var(--white); padding: 0.5rem; border-radius: 999px;">
@@ -18,7 +18,7 @@
 
 <div style="padding: 3rem 5%;">
     <div style="display: flex; gap: 2rem; align-items: flex-start;">
-        <!-- Sidebar Categories -->
+        ///Sidebar Categories
         <div style="width: 250px; flex-shrink: 0; background: var(--white); padding: 1.5rem; border-radius: var(--radius); box-shadow: var(--shadow); position: sticky; top: 100px;">
             <h3 style="margin-bottom: 1.2rem; font-size: 1.1rem;">Categories</h3>
             <ul style="list-style: none;">
@@ -48,7 +48,7 @@
                                     <img src="${svc.imagePath}" alt="${svc.name}" style="width: 100%; height: 100%; object-fit: cover;">
                                 </c:when>
                                 <c:otherwise>
-                                    <span style="color: var(--secondary); font-weight: 600;">No Image Available</span>
+                                    <span style="color: var(--secondary); font-weight: 600;"> Image not Available</span>
                                 </c:otherwise>
                             </c:choose>
                         </div>
@@ -62,10 +62,10 @@
                                 <div style="display: flex; gap: 0.5rem; align-items: center;">
                                     <a href="${pageContext.request.contextPath}/wishlist?action=add&id=${svc.id}" title="Add to Wishlist" style="text-decoration: none; color: #cbd5e1; transition: color 0.3s; display: flex; align-items: center;" onmouseover="this.style.color='var(--danger)'" onmouseout="this.style.color='#cbd5e1'">
                                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px; height: 24px;">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /> ///
                                         </svg>
                                     </a>
-                                    <a href="${pageContext.request.contextPath}/book?id=${svc.id}" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Book Now</a>
+                                    <a href="${pageContext.request.contextPath}/book?id=${svc.id}" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Book now</a>
                                 </div>
                             </div>
                         </div>
@@ -75,9 +75,10 @@
 
             <c:if test="${empty services}">
                 <div style="text-align: center; padding: 4rem 2rem; background: var(--white); border-radius: var(--radius);">
-                    <div style="font-size: 3rem; margin-bottom: 1rem;">🔍</div>
-                    <h3>No services found</h3>
-                    <p style="color: var(--secondary);">Try adjusting your search or category filters.</p>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">
+                        🔍</div>
+                    <h3>Services notfound</h3>
+                    <p style="color: var(--secondary);">Try adjusting for your search or category filters.</p>
                 </div>
             </c:if>
         </div>

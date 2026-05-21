@@ -4,9 +4,8 @@ import java.io.Serializable;
 import java.math.BigDecimal;
 import java.sql.Timestamp;
 
-/**
- * Service Entity representing the actual services offered.
- */
+/// Service Entity representing the actual services offered.
+
 public class Service implements Serializable {
     private int id;
     private String name;
@@ -19,7 +18,7 @@ public class Service implements Serializable {
 
     public Service() {}
 
-    // Getters and Setters
+    // Getters & Setters
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
 

@@ -24,7 +24,7 @@ public class Booking implements Serializable {
 
     public Booking() {}
 
-    // Getters and Setters
+    // Getters & Setters
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
 

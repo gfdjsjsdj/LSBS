@@ -1,6 +1,6 @@
 <jsp:include page="WEB-INF/views/common/header.jsp" />
 
-<!-- Hero Section -->
+///Hero Section
 <div style="position: relative; height: 80vh; min-height: 500px; background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 10%; color: white; overflow: hidden;">
     <div style="z-index: 10; max-width: 800px; display: flex; flex-direction: column; align-items: center;">
         <span style="display: inline-block; padding: 0.5rem 1rem; background: rgba(255,255,255,0.1); border-radius: 999px; font-size: 0.8rem; font-weight: 700; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 1px; border: 1px solid rgba(255,255,255,0.2);">
@@ -17,13 +17,13 @@
             <a href="${pageContext.request.contextPath}/register" class="btn" style="border: 2px solid rgba(255,255,255,0.3); color: white; padding: 1rem 2.5rem; font-size: 1.1rem;">Join Now</a>
         </div>
     </div>
-    
-    <!-- Abstract Shapes for "WOW" effect -->
+
+    /// Abstract Shapes for "WOW" effect
     <div style="position: absolute; right: -10%; top: -10%; width: 500px; height: 500px; background: rgba(255,255,255,0.05); border-radius: 50%;"></div>
     <div style="position: absolute; right: 5%; bottom: 5%; width: 300px; height: 300px; background: rgba(255,255,255,0.03); border-radius: 50%;"></div>
 </div>
 
-<!-- How it Works -->
+///How it Works
 <div style="padding: 6rem 10%; background: var(--white);">
     <div style="text-align: center; margin-bottom: 4rem;">
         <h2 style="font-size: 2.5rem; color: var(--dark); margin-bottom: 1rem;">How LSBS Works</h2>
@@ -49,11 +49,11 @@
     </div>
 </div>
 
-<!-- Testimonial Section -->
+///Testimonial Section
 <div style="padding: 4rem 10%; background: #f8fafc; text-align: center;">
     <h2 style="font-size: 2.5rem; color: var(--dark); margin-bottom: 3rem;">What Our Customers Say</h2>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 1000px; margin: 0 auto;">
-        
+
         <!-- Testimonial 1 -->
         <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: var(--shadow); position: relative; text-align: left;">
             <div style="font-size: 3rem; color: #e2e8f0; position: absolute; top: 0.5rem; left: 1.5rem; font-family: serif; line-height: 1;">"</div>
@@ -91,7 +91,7 @@
     </div>
 </div>
 
-<!-- CTA Section -->
+//CTA Section
 <div style="margin: 4rem 10%; background: var(--dark); border-radius: 30px; padding: 4rem; text-align: center; color: white;">
     <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem;">Ready to simplify your life?</h2>
     <p style="opacity: 0.8; margin-bottom: 2.5rem; font-size: 1.1rem;">Join thousands of users who trust LSBS for their daily needs.</p>

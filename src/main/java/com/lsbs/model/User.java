@@ -3,9 +3,8 @@ package com.lsbs.model;
 import java.io.Serializable;
 import java.sql.Timestamp;
 
-/**
- * User Entity representing the 'users' table.
- */
+/// User Entity representing the 'users' table.
+
 public class User implements Serializable {
     private int id;
     private String fullName;
@@ -14,7 +13,7 @@ public class User implements Serializable {
     private String phone;
     private String address;
     private int roleId;
-    private String roleName; // Helper field for display
+    private String roleName; // Help field for display
     private Timestamp createdAt;
 
     public User() {}

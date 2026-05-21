@@ -4,7 +4,7 @@
 <div style="padding: 5rem 10%; background: #f8fafc; min-height: 80vh; display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem;">
     <div>
         <h1 style="font-size: 2.5rem; color: var(--dark); margin-bottom: 1.5rem;">Get in Touch</h1>
-        <p style="color: var(--secondary); margin-bottom: 3rem; font-size: 1.1rem;">Have a question about our services or need help with a booking? Our team is here to support you.</p>
+        <p style="color: var(--secondary); margin-bottom: 3rem; font-size: 1.1rem;">Have a question about our services or need help you with a booking? Our team is here to support you.</p>
         
         <div style="display: flex; flex-direction: column; gap: 2rem;">
             <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
@@ -16,7 +16,7 @@
                 </div>
                 <div>
                     <h4 style="margin-bottom: 0.5rem;">Office Address</h4>
-                    <p style="color: var(--secondary); font-size: 0.95rem;">123 Service Lane, Tech City,<br>State 56789, Country</p>
+                    <p style="color: var(--secondary); font-size: 0.95rem;">123 Service Lane, Tech City,<br>State 53719, Country</p>
                 </div>
             </div>
             <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
@@ -45,13 +45,13 @@
     </div>
 
     <div style="background: white; padding: 3rem; border-radius: var(--radius); box-shadow: var(--shadow);">
-        <h3 style="margin-bottom: 2rem;">Send us a Message</h3>
+        <h3 style="margin-bottom: 2rem;">Send us a message</h3>
 
         <c:if test="${not empty successMsg}">
-            <div class="alert alert-success">${successMsg}</div>
+            <div class="alert alert-success">${SuccessMsg}</div>
         </c:if>
         <c:if test="${not empty errorMsg}">
-            <div class="alert alert-error">${errorMsg}</div>
+            <div class="alert alert-error">${ErrorMsg}</div>
         </c:if>
 
         <form action="${pageContext.request.contextPath}/contact" method="POST">
@@ -73,7 +73,7 @@
                 <label for="message">Your Message</label>
                 <textarea id="message" name="message" class="form-control" rows="6" placeholder="Tell us more about your inquiry..." required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; margin-top: 1rem;">Send Message</button>
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; margin-top: 1rem;">Send message</button>
         </form>
     </div>
 </div>

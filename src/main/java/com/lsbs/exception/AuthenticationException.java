@@ -1,8 +1,6 @@
 package com.lsbs.exception;
 
-/**
- * Custom exception for authentication failures.
- */
+
 public class AuthenticationException extends Exception {
     public AuthenticationException(String message) {
         super(message);
@@ -12,3 +10,4 @@ public class AuthenticationException extends Exception {
         super(message, cause);
     }
 }
+/// Custom exception for authentication failures.

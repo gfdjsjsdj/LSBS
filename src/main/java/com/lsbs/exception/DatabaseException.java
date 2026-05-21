@@ -1,8 +1,6 @@
 package com.lsbs.exception;
 
-/**
- * Custom exception for database operations.
- */
+
 public class DatabaseException extends RuntimeException {
     public DatabaseException(String message) {
         super(message);
@@ -12,3 +10,4 @@ public class DatabaseException extends RuntimeException {
         super(message, cause);
     }
 }
+///Custom exception for database operations.

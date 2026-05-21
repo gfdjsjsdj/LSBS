@@ -22,8 +22,11 @@
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
                         <div class="form-group">
                             <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--dark);">Full Name</label>
-                            <input type="text" name="fullName" value="${user.fullName}" required 
-                                   style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 5px;">
+                            <input
+                                    type="text"
+                                    name="fullName"
+                                    value="${user.fullName}"
+                                    required>
                         </div>
                         <div class="form-group">
                             <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--dark);">Email Address</label>
@@ -36,13 +39,19 @@
                     <div style="display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
                         <div class="form-group">
                             <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--dark);">Phone Number</label>
-                            <input type="text" name="phone" value="${user.phone}" required 
-                                   style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 5px;">
+                            <input
+                                    type="text"
+                                    name="phone"
+                                    value="${user.phone}"
+                                    required>
                         </div>
                         <div class="form-group">
                             <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--dark);">Current Address</label>
-                            <textarea name="address" rows="3" required 
-                                      style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 5px;">${user.address}</textarea>
+                            <textarea name="address"
+                                      rows="3"
+                                      required>
+                                ${user.address}
+                            </textarea>
                         </div>
                     </div>
 

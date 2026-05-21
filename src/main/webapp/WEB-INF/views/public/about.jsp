@@ -13,7 +13,7 @@
                 The Local Service Booking System (LSBS) was founded on a simple principle: finding a reliable professional should be as easy as ordering a meal. We've built a platform that bridges the gap between skilled experts and homeowners who value quality and reliability.
             </p>
             <p style="color: var(--secondary); line-height: 1.8;">
-                Whether it's an emergency plumbing repair or a routine house cleaning, our mission is to ensure that every booking is handled with the utmost professionalism and care.
+                Whether it's an emergency House cleaning or Plumbing repair, our mission is to ensure that every booking is handled with professionalism and care.
             </p>
         </div>
         <div style="height: 400px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);">

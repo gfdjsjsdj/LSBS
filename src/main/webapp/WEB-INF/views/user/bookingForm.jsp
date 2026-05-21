@@ -7,7 +7,7 @@
 </style>
 
 <div class="booking-container">
-    <!-- Service Summary -->
+    ///Service Summary
     <div style="background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); height: fit-content;">
         <h2 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Booking Summary</h2>
         <div style="display: flex; flex-direction: column; gap: 1rem;">
@@ -26,7 +26,7 @@
         </div>
     </div>
 
-    <!-- Booking Form -->
+    /// Booking Form
     <div style="background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: var(--shadow);">
         <h2 style="margin-bottom: 2rem;">Schedule Your Service</h2>
 
@@ -47,15 +47,17 @@
             </div>
 
             <div class="form-group">
-                <label for="notes">Special Notes (Optional)</label>
-                <textarea id="notes" name="notes" class="form-control" rows="4" 
-                          placeholder="e.g. Please bring extra cleaning supplies or specific instructions."></textarea>
+                <label for="notes">Any special Notes (Optional)
+                </label>
+                <textarea id="notes" name="notes" class="form-control" rows="4"
+                          placeholder="e.g. Please bring extra cleaning supplies or specific instructions.">
+                    </textarea>
             </div>
 
             <div style="margin-top: 2rem;">
-                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1rem;">Confirm and Book Now</button>
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1rem;">Confirm & Book Now</button>
                 <p style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--secondary);">
-                    You will not be charged until the service is completed.
+                    You dont have to pay until the service is completed.
                 </p>
             </div>
         </form>

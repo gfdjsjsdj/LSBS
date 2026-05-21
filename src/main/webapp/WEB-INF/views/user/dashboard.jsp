@@ -8,11 +8,11 @@
         <p style="color: var(--secondary);">Track your bookings and manage your account here.</p>
     </div>
 
-    <div class="alert alert-success" style="max-width: 600px; display: ${not empty successMsg ? 'block' : 'none'}">${successMsg}</div>
+    <div class="alert alert-success" style="max-width: 600px; display: ${not empty successMsg ? 'block' : 'none'}">${SuccessMsg}</div>
     <% if (session.getAttribute("successMsg") != null) session.removeAttribute("successMsg"); %>
 
     <div style="display: grid; grid-template-columns: 300px 1fr; gap: 2rem;">
-        <!-- Profile Info Card -->
+        /// INFO card for profile
         <div style="background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); height: fit-content;">
             <div style="width: 80px; height: 80px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 700; margin-bottom: 1.5rem;">
                 ${sessionScope.user.fullName.substring(0, 1)}
@@ -21,24 +21,27 @@
             <div style="display: flex; flex-direction: column; gap: 0.8rem; font-size: 0.9rem;">
                 <div>
                     <span style="color: var(--secondary); display: block;">Email</span>
-                    <strong>${sessionScope.user.email}</strong>
+                    <strong>${sessionScope.user.email}
+                    </strong>
                 </div>
                 <div>
                     <span style="color: var(--secondary); display: block;">Phone</span>
-                    <strong>${sessionScope.user.phone}</strong>
+                    <strong>${sessionScope.user.phone}
+                    </strong>
                 </div>
                 <div>
                     <span style="color: var(--secondary); display: block;">Address</span>
-                    <strong>${not empty sessionScope.user.address ? sessionScope.user.address : 'Not set'}</strong>
+                    <strong>${not empty sessionScope.user.address ? sessionScope.user.address : 'Not set'}
+                    </strong>
                 </div>
             </div>
             <a href="${pageContext.request.contextPath}/user/profile" class="btn" style="width: 100%; margin-top: 2rem; background: #f1f5f9; color: var(--dark); text-align: center;">Edit Profile</a>
         </div>
 
-        <!-- Booking History -->
+        /// History for booking
         <div style="background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
-            <h3 style="margin-bottom: 1.5rem;">Recent Bookings</h3>
-            
+            <h3 style="margin-bottom: 1.5rem;">Past Bookings</h3> //
+
             <c:choose>
                 <c:when test="${not empty bookings}">
                     <div style="display: flex; flex-direction: column; gap: 1rem;">
@@ -51,7 +54,7 @@
                                     </div>
                                     <div style="margin-top: 0.5rem; font-size: 0.8rem; font-style: italic; color: #64748b;">
                                         Total: $${b.totalPrice}
-                                    </div>
+                                    </div> ///
                                 </div>
                                 <div style="text-align: right;">
                                     <c:set var="statusColor" value="#94a3b8" />
@@ -59,13 +62,13 @@
                                     <c:if test="${b.status == 'APPROVED'}"><c:set var="statusColor" value="#3b82f6" /></c:if>
                                     <c:if test="${b.status == 'COMPLETED'}"><c:set var="statusColor" value="#10b981" /></c:if>
                                     <c:if test="${b.status == 'CANCELLED'}"><c:set var="statusColor" value="#ef4444" /></c:if>
-                                    
+
                                     <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem;">
                                         <span style="display: inline-block; padding: 0.4rem 1rem; border-radius: 999px; background: ${statusColor}15; color: ${statusColor}; font-size: 0.75rem; font-weight: 700; text-transform: uppercase;">
                                             ${b.status}
                                         </span>
                                         <c:if test="${b.status == 'PENDING'}">
-                                            <a href="${pageContext.request.contextPath}/dashboard?action=cancel&id=${b.id}" 
+                                            <a href="${pageContext.request.contextPath}/dashboard?action=cancel&id=${b.id}"
                                                onclick="return confirm('Are you sure you want to cancel this booking?');"
                                                style="color: #ef4444; font-size: 0.8rem; text-decoration: none; font-weight: 600;">Cancel Booking</a>
                                         </c:if>

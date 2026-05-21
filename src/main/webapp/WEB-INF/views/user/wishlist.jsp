@@ -8,7 +8,7 @@
             <h1 style="color: var(--dark);">My Wishlist</h1>
             <p style="color: var(--secondary);">Services you've saved for later.</p>
         </div>
-        <a href="${pageContext.request.contextPath}/services" class="btn" style="background: #f1f5f9; color: var(--dark); font-weight: 600;">Browse More Services</a>
+        <a href="${pageContext.request.contextPath}/services" class="btn" style="background: #f1f5f9; color: var(--dark); font-weight: 600;">Discover More Services</a>
     </div>
 
     <div style="background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden;">
@@ -52,8 +52,8 @@
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 48px; height: 48px; color: #cbd5e1; margin-bottom: 1rem;">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                             </svg>
-                            <p style="font-size: 1.1rem; margin-bottom: 0;">Your wishlist is currently empty.</p>
-                            <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 0.5rem;">Save your favorite services here to book them later.</p>
+                            <p style="font-size: 1.1rem; margin-bottom: 0;">Your wishlist is  empty.</p>
+                            <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 0.5rem;">Save your favorite services  to book them later.</p>
                         </td>
                     </tr>
                 </c:if>
